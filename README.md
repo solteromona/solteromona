@@ -60,8 +60,8 @@ Senior Software Engineer with **over 12 years of professional experience** build
 ### 📊 System Telemetry (GitHub Statistics)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=solteromona&show_icons=true&theme=neutral&hide_border=true&include_all_commits=true" alt="Federico's GitHub Stats" height="155" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solteromona&layout=compact&theme=neutral&hide_border=true" alt="Most Used Languages" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api?username=solteromona&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="Federico's GitHub Stats" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solteromona&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" height="155" />
 </p>
 
 ---
