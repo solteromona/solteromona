@@ -1,57 +1,72 @@
-# Hi there! I'm Federico Andrés Solterman 👋
+# Federico Andrés Solterman
+**Senior Software Engineer | Java Backend Specialist | Full-Stack**  
+*Building scalable, high-performance distributed architectures.*
 
-Senior Software Engineer and Backend Architecture Specialist with over 12 years of professional experience. I am passionate about designing and building high-availability, scalable, and mission-critical distributed systems[cite: 1].
-
-My core expertise lies in the **Java/Spring Boot** ecosystem and **Event-Driven Architectures (EDA)**[cite: 1], complemented by a robust Full-Stack capability to deliver clean, end-to-end engineering solutions[cite: 1].
-
----
-
-### 💻 Tech Stack & Tools
-
-#### Backend & Core
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-#### Streaming, Data & Cloud
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-#### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-#### AI-Driven Workflow & Productivity
-![GitHub Copilot](https://img.shields.io/badge/Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini AI](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-
----
-
-### 🚀 Professional Highlights
-
-*   **Enterprise-Scale Systems:** Architected and modernized critical platforms processing billions of global transactions for Fortune 500 companies, including **PayPal**, **The Walt Disney Company**, and **Southwest Airlines**[cite: 1].
-*   **Modernization & Migration:** Highly skilled in breaking down complex, legacy monolithic applications into decoupled, resilient microservices and high-throughput batch systems with zero downtime[cite: 1].
-*   **AI-Enhanced Engineering:** Actively leverage AI-driven tools (Copilot, Claude, Gemini, Atlassian Rovo) within my daily workflow to streamline boilerplate logic, accelerate refactoring, and optimize unit/integration test coverage[cite: 1].
-*   **Global Collaboration:** Deep experience operating within distributed, cross-functional international Agile teams, working seamlessly in high-demand corporate environments[cite: 1].
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=solteromona&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="Federico's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solteromona&layout=compact&theme=dark&hide_border=true" alt="Most Used Languages" height="150" />
+<p align="left">
+  <a href="https://linkedin.com/in/federico-solterman-22661636/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:fedesoldev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Location-Córdoba,%20AR-lightgrey?style=flat-square&logo=google-maps&logoColor=white" alt="Location">
+  <img src="https://img.shields.io/badge/Relocation-Spain%20/%20EU-blue?style=flat-square" alt="Relocation">
 </p>
 
 ---
 
-### 📬 Let's Connect
-*   **LinkedIn:** [linkedin.com/in/federico-solterman-22661636/](https://linkedin.com/in/federico-solterman-22661636/)[cite: 1]
-*   **Email:** [fedesoldev@gmail.com](mailto:fedesoldev@gmail.com)[cite: 1]
-*   🌍 *Open to relocation opportunities in Spain / European Union and available for fully remote roles within EU time zones.*[cite: 1]
+### 🌐 System Overview (Executive Summary)
+Senior Software Engineer with **over 12 years of professional experience** building scalable, mission-critical systems. Deeply specialized in **Backend Architecture** (Java ecosystem & Event-Driven Systems) with a robust **Full-Stack capability**[cite: 2]. 
+
+*   **Proven Impact:** Recently engineered large-scale loyalty systems at **PayPal**, and architected core platforms for Fortune 500 clients including **The Walt Disney Company** and **Southwest Airlines**[cite: 2].
+*   **Operational Focus:** Expert in monolithic decomposition, high-availability microservices, and modernizing legacy infrastructures with zero downtime[cite: 2].
+*   **Next-Gen Workflow:** Highly proficient in leveraging AI-driven toolchains to maximize technical productivity and refine system efficiency[cite: 2].
+
+---
+
+### 🛠️ Technical Stack & Core Infrastructure
+
+[Client / UI Layers] ──► [API Gateway / GraphQL] ──► [Microservices / Spring Boot] ──► [Kafka Bus] ──► [Polyglot DBs]
+
+#### 🛡️ Core Backend & Architecture
+*   **Languages & Frameworks:** Java (8/11/17), Spring Boot, Spring Batch, Spring Security, Node.js, GraphQL, REST, SOAP[cite: 2].
+*   **Architecture Patterns:** Event-Driven Architecture (EDA), Microservices, Domain-Driven Design (DDD), High-Availability Systems[cite: 2].
+*   **Messaging & Streaming:** Apache Kafka, PayPal Atlas (Event Bus)[cite: 2].
+
+#### ☁️ Cloud, DevOps & Databases
+*   **Cloud & Infrastructure:** AWS (EC2, S3, RDS, Lambda), Docker, Docker Compose[cite: 2].
+*   **CI/CD & Automation:** Git, GitHub Actions, GitLab CI/CD, Jenkins, Harness (GitOps), Maven[cite: 2].
+*   **Persistence Layers:** PostgreSQL, Oracle, MySQL, MongoDB, SQL Server, DB2[cite: 2].
+
+#### 🎨 Frontend, Testing & AI Tools
+*   **User Interface:** React, Next.js, Angular, JavaScript (ES6+), HTML5/CSS3[cite: 2].
+*   **Quality Assurance:** JUnit, Mockito, Cucumber (BDD), Selenium, TDD (Targeting 80-90% Code Coverage)[cite: 2].
+*   **AI Productivity:** GitHub Copilot, Claude, Gemini, Atlassian Rovo[cite: 2].
+
+---
+
+### 🚀 Selected Architectural Milestones
+
+#### 💳 PayPal — Senior Backend Engineer
+*   Led the structural migration of high-stakes C++ legacy monoliths into Java microservices on Spring Boot, modernizing global transaction frameworks handling billions of calls[cite: 2].
+*   Designed highly concurrent Spring Batch processing architectures executing millions of daily database interactions under strict zero-downtime constraints[cite: 2].
+*   Designed an optimized GraphQL backend federation layer backed by aggressive caching mechanisms to radically decrease client-side API latency[cite: 2].
+
+#### 🎓 Universidad Siglo 21 (via Bitlogic) — Full Stack Engineer
+*   Architected from scratch a centralized Student Management System replacing legacy platforms to securely process the academic data of over 100,000 active students[cite: 2].
+*   Implemented a high-performance polyglot database layout integrating Oracle, PostgreSQL, and MongoDB to optimize data flow across independent academic micro-domains[cite: 2].
+
+#### ✈️ Southwest Airlines (via Globant) — Full Stack Engineer
+*   Decoupled mission-critical Java 6 monolith domains into stateless Java 8 / Spring Boot microservices, isolating core crew-scheduling and flight-planning business engines[cite: 2].
+
+---
+
+### 📊 System Telemetry (GitHub Statistics)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=solteromona&show_icons=true&theme=neutral&hide_border=true&include_all_commits=true" alt="Federico's GitHub Stats" height="155" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solteromona&layout=compact&theme=neutral&hide_border=true" alt="Most Used Languages" height="155" />
+</p>
+
+---
+
+### 📡 Contact Information
+*   **LinkedIn:** [/in/federico-solterman-22661636](https://linkedin.com/in/federico-solterman-22661636/)[cite: 2]
+*   **Email:** [fedesoldev@gmail.com](mailto:fedesoldev@gmail.com)[cite: 2]
+*   **Availability:** Open to remote contracts or hybrid po
